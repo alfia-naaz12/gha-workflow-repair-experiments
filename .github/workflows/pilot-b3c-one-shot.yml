@@ -1,6 +1,6 @@
 name: Pilot - Expression Condition - One Shot
 
-on: [pull_request, push]
+on: workflow_dispatch
 
 jobs:
   build-kernel-aosp-deb-job:

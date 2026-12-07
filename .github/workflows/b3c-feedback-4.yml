@@ -1,6 +1,6 @@
 name: Pilot - Feedback Iterative - Attempt 4
 
-on: [pull_request, push]
+on: workflow_dispatch
 
 jobs:
   build-kernel-aosp-deb-job:
